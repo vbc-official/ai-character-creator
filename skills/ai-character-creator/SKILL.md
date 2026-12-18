@@ -1,12 +1,7 @@
 ---
 name: ai-character-creator
-description: "Design consistent original characters, turnaround sheets, lore profiles, and seed-locked prompts. Thiết kế nhân vật nguyên bản đồng nhất đa góc nhìn kèm hồ sơ tính cách chi tiết."
-metadata:
-  title: "AI Character Creator"
-  group: "Global Bilingual"
-  target_users: "Storytellers, Game/Brand Designers / Tác giả, Thiết kế"
-  menu_categories: ["Design", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Character Creator: Design consistent original characters, turnaround sheets, lore profiles, and seed-locked prompts. Thiết kế nhân vật nguyên bản đồng nhất đa góc nhìn kèm hồ sơ tính cách chi tiết.
 ---
 
 # AI Character Creator
